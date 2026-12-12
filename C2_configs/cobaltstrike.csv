@@ -106388,7 +106388,7 @@ Host: download.windowsupdate.com
 .cab","/c/msdownload/update/others/2016/12/3215234_","Accept: */*
 download.windowsupdate.com/c/
 Host
-.cab",0,"Not Found","Windows-Update-Agent/10.0.10011.16384 Client-Protocol/1.40",1359593325," Not Found","Not Found"
+.cab",0,"Not Found","Windows-Update-Agent/10.0.10011.16384 Client-Protocol/1.40",1359593325,"Not Found","Not Found"
 "12/16/2021 08:44:38.937","1.199.75.8","CHINANET-BACKBONE No.31,Jin-rong Street",HTTPS,"10.0.2.10,/api/getit",9090,3000,0,"Use IE settings","",,"Accept: */*
 SESSIONID=
 Cookie","/api/postit","Accept: */*
@@ -125510,7 +125510,7 @@ s=1123123",0,"Not Found","Mozilla/5.0 (Windows NT 6.1) AppleWebKit/587.38 (KHTML
 Referer: http://code.jquery.com/
 Accept-Encoding: gzip, deflate
 __cfduid=
-Cookie","/jquery-3.3.2.min.js","Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Cookie", "/jquery-3.3.2.min.js","Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
 Referer: http://code.jquery.com/
 Accept-Encoding: gzip, deflate
 __cfduid",0,"Not Found","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.78 Safari/537.36",1580103824,"Not Found","Not Found"
@@ -142014,7 +142014,7 @@ Accept-Encoding: gzip, deflate
 __cfduid",0,"Not Found","Mozilla/5.0 (Windows NT 6.3; Trident/7.0; rv:11.0) like Gecko",1234567890,"Not Found","Not Found"
 "04/18/2022 11:06:30.094","62.234.116.141","TENCENT-NET-AP Shenzhen Tencent Computer Systems Company Limited",HTTP,"62.234.116.141,/ca",86,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"","Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Win64; x64; Trident/5.0)",305419896,"0.0.0.0",0
-"04/18/2022 13:39:59.694","146.0.74.45","HOSTKEY-AS",HTTP, "axikok.com,/apiv8/getStatus",8080,10000,0,"Use IE settings","",,"X-Client: notevil
+"04/18/2022 13:39:59.694","146.0.74.45","HOSTKEY-AS",HTTP,"axikok.com,/apiv8/getStatus",8080,10000,0,"Use IE settings","",,"X-Client: notevil
 Cookie","/apiv8/updateConfig","X-Client: notevil
 key",0,"Not Found","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.110 Safari/537.36 Edg/96.0.1054.62",1580103824,"Not Found","Not Found"
 "04/18/2022 13:41:21.325","216.127.185.26","MULTA-ASN1",HTTP,"216.127.185.26,/cx",8081,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
@@ -166183,7 +166183,7 @@ Cookie","/generate/military/Q9N0FCG5G","Accept: text/html, image/*, application/
 Accept-Language: ca
 Accept-Encoding: gzip, identity
 _VAXSUOHB",0,"Not Found","Mozilla/5.0 (Windows NT 6.2; WOW64; rv:41.0) Gecko/20100101 Firefox/41.0",206546002,"Not Found","Not Found"
-"08/09/2022 02:24:50.590","147.182.143.122","DIGITALOCEAN-ASN",HTTP,"167.172.131.98,/jquery-3.3.1.min.js",80,45000,37,"Use IE settings","Host: bäxter.com
+"08/09/2022 02:24:50.590", "147.182.143.122","DIGITALOCEAN-ASN",HTTP,"167.172.131.98,/jquery-3.3.1.min.js",80,45000,37,"Use IE settings","Host: bäxter.com
 ",,"Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
 Referer: http://code.jquery.com/
 Accept-Encoding: gzip, deflate
@@ -205927,7 +205927,7 @@ id",0,"Not Found","Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.
 id",0,"Not Found","Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; WOW64; Trident/5.0; MALCJS)",391144938,"Not Found","Not Found"
 "03/10/2023 13:56:42.101","106.55.226.8","Tencent cloud computing (Beijing) Co., Ltd.",HTTPS,"106.55.226.8,/en_US/all.js",443,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 5.1; .NET CLR 2.0.50727; .NET CLR 3.0.04506.30)",999999,"Not Found","Not Found"
-"03/10/2023 14:00:35.404","106.55.226.8","Tencent cloud computing (Beijing) Co., Ltd.",HTTP,"106.55.226.8,/pixel.gif",88,60000,0,"Use IE settings","", ,Cookie,"/submit.php","Content-Type: application/octet-stream
+"03/10/2023 14:00:35.404","106.55.226.8","Tencent cloud computing (Beijing) Co., Ltd.",HTTP,"106.55.226.8,/pixel.gif",88,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1; WOW64; Trident/4.0; SLCC2; .NET CLR 2.0.50727)",999999,"Not Found","Not Found"
 "03/10/2023 14:07:11.204","54.147.79.98","AMAZON-AES",HTTPS,"54.147.79.98,/ptj",443,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; Trident/6.0)",950289937,"Not Found","Not Found"
@@ -224544,7 +224544,7 @@ Connection: close
 Accept: */*
 Accept-Encoding: br
 lu=
-Cookie","/get","Host: adspirenetwork.com
+Cookie ","/get","Host: adspirenetwork.com
 Connection: close
 Accept-Language: en-US
 Content-Type: text/plain
@@ -262268,7 +262268,7 @@ SRCHUID=
 SRCHD=AF=NOFORM;
 Cookie
 lid",0,"Not Found","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36",987654321,"Not Found","Not Found"
-"07/22/2024 22:28:20.586","66.42.43.38","AS-CHOOPA" ,HTTPS,"66.42.43.38,/j.ad",443,60000,0,"Use IE settings","Not Found",,Cookie,"/submit.php","Content-Type: application/octet-stream
+"07/22/2024 22:28:20.586","66.42.43.38","AS-CHOOPA",HTTPS,"66.42.43.38,/j.ad",443,60000,0,"Use IE settings","Not Found",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"","Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0; .NET CLR 2.0.50727)",0,"0.0.0.0",0
 "07/22/2024 22:28:31.039","175.178.160.167","TENCENT-NET-AP Shenzhen Tencent Computer Systems Company Limited",HTTPS,"172.16.101.187,/dpixel",443,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0; QQDownload 733; .NET CLR 2.0.50727)",100000,"Not Found","Not Found"
@@ -277462,7 +277462,7 @@ Accept-Encoding: gzip, deflate
 __cfduid",0,"Not Found","Mozilla/5.0 (Windows NT 6.3; Trident/7.0; rv:11.0) like Gecko",999999,"Not Found","Not Found"
 "12/24/2024 11:06:46.906","121.40.203.118","Aliyun Computing Co., LTD",HTTP,"121.40.203.118,/j.ad",8080,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; WOW64; Trident/6.0; MASAJS)",391144938,"Not Found","Not Found"
-"12/24/2024 16:00:29.650","119.91.95.88","Tencent cloud computing (Beijing) Co., Ltd.",HTTPS,"119.91.95.88,/updates.rss",443,60000,0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
+"12/24/2024 16:00:29.650","119.91.95.88","Tencent cloud computing (Beijing) Co., Ltd.",HTTPS,"119.91.95.88,/updates.rss",443,60000, 0,"Use IE settings","",,Cookie,"/submit.php","Content-Type: application/octet-stream
 id",0,"Not Found","Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0; BTRS125526)",987654321,"Not Found","Not Found"
 "12/24/2024 17:34:36.697","43.135.99.3","Asia Pacific Network Information Center, Pty. Ltd.","Hybrid HTTP DNS","online.idc.zone,/jquery-3.3.1.min.js",53,45000,37,"Use IE settings","",,,"Not Found",,0,"Not Found","Not Found",100000000,"74.125.196.113",0
 "12/24/2024 21:10:48.344","118.25.91.151","Tencent Cloud Computing (Beijing) Co., Ltd",HTTP,"42.194.242.147,/introduction/edr",80,12000,20,"Use IE settings","",,"Accept-Encoding: gzip, deflate
